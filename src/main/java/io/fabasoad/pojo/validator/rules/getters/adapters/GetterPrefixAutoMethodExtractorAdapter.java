@@ -6,6 +6,7 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Objects;
 
+/** Finds a getter with the standard prefix, falling back to no prefix. */
 public class GetterPrefixAutoMethodExtractorAdapter implements MethodExtractorAdapter {
 
   @Override

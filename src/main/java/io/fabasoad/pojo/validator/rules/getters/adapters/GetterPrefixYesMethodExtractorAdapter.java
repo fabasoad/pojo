@@ -5,6 +5,7 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Locale;
 
+/** Finds a getter with the standard {@code is}/{@code get} prefix. */
 public class GetterPrefixYesMethodExtractorAdapter implements MethodExtractorAdapter {
 
   private static String buildMethodName(final Field field) {

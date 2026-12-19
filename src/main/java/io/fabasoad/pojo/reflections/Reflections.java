@@ -9,8 +9,17 @@ import java.io.IOException;
 import java.util.Set;
 import java.util.function.Predicate;
 
+/** Utility for discovering classes on the class path. */
 public class Reflections {
 
+  /**
+   * Finds all classes in the given package.
+   *
+   * @param packageName package to scan
+   * @param recursive whether to include classes from sub-packages
+   * @return the discovered classes
+   * @throws ReflectionsException if the class path cannot be read
+   */
   @SuppressWarnings("All")
   public Set<Class<?>> getClasses(final String packageName, final boolean recursive) {
     final ClassPath classPath;
