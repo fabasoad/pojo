@@ -4,6 +4,7 @@ import io.fabasoad.pojo.validator.exceptions.ValidationException;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 
+/** Finds a getter named exactly like the field. */
 public class GetterPrefixNoMethodExtractorAdapter implements MethodExtractorAdapter {
 
   @Override

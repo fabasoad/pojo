@@ -31,7 +31,7 @@ repos:
       - id: gitleaks
         stages: ["pre-commit", "pre-push"]
   - repo: https://github.com/fabasoad/pre-commit-snyk
-    rev: v1.1.0
+    rev: v1.1.1
     hooks:
       - id: snyk-test
         args:
@@ -39,7 +39,7 @@ repos:
           - --hook-args=--log-level debug
         stages: ["pre-push"]
   - repo: https://github.com/fabasoad/pre-commit-grype
-    rev: v0.7.0
+    rev: v0.7.1
     hooks:
       - id: grype-dir
         args:
@@ -47,15 +47,16 @@ repos:
           - --hook-args=--log-level debug
         stages: ["pre-push"]
   - repo: https://github.com/fabasoad/pre-commit-checkstyle
-    rev: v1.0.0
+    rev: v1.0.2
     hooks:
       - id: checkstyle-google
         args:
           - --checkstyle-args=--exclude=.idea --exclude=.gradle
           - --hook-args=--log-level debug
         stages: ["pre-push"]
+        verbose: true
   - repo: https://github.com/google/osv-scanner
-    rev: v2.7.1
+    rev: v2.8.0
     hooks:
       - id: osv-scanner
         args:
@@ -70,7 +71,7 @@ repos:
         args: ['-R', 'java-basic,java-empty,java-imports,java-unnecessary,java-unusedcode', '-dir', '.']
         exclude: /test/
   - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-    rev: v2.16.0
+    rev: v2.17.0
     hooks:
       - id: pretty-format-java
         args: [--autofix, --google-java-formatter-version=2.0.0]

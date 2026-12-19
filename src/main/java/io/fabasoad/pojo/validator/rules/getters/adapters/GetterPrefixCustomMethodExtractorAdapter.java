@@ -5,6 +5,11 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Locale;
 
+/**
+ * Finds a getter with a custom prefix.
+ *
+ * @param prefix the getter prefix
+ */
 public record GetterPrefixCustomMethodExtractorAdapter(String prefix)
     implements MethodExtractorAdapter {
 
