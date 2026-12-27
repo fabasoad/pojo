@@ -56,7 +56,7 @@ repos:
         stages: ["pre-push"]
         verbose: true
   - repo: https://github.com/google/osv-scanner
-    rev: v2.8.0
+    rev: v2.8.1
     hooks:
       - id: osv-scanner
         args:
