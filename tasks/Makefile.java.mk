@@ -4,7 +4,7 @@ java/install: ## Installs all the dependencies and writes the exact versions to 
 	@./gradlew dependencies --write-locks
 
 java/build: ## Builds the whole project using gradle
-	@./gradlew build --refresh-dependencies --warning-mode all
+	@./gradlew build --warning-mode all
 
 java/global: ## Sets Java version of this project as a global Java version
 	@grep -Eo 'java [0-9.-]+' .tool-versions | xargs asdf global
